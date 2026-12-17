@@ -1,16 +1,37 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./Banner-Dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./Banner.png" />
+  <img src="./Banner.png" alt="Faizan Khokhar (@FznKhokhar)" width="100%" />
+</picture>
 
-<!--
-**FznKhokhar/FznKhokhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
 
-Here are some ideas to get you started:
+**Hey, I am Faizan Khokhar. I am an Entrepreneur.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+|  |  |
+|---|---|
+| Name | **Faizan Khokhar** |
+| Username | **@FznKhokhar** |
+| Work | **Entrepreneur** |
+| Location | **Pakistan** |
+
+---
+
+## Find me here
+
+|  |  |
+|---|---|
+| YouTube | [@FznKhokhar](https://www.youtube.com/@FznKhokhar) |
+| Instagram | [@FznKhokhar](https://www.instagram.com/FznKhokhar) |
+| X | [@FznKhokhar](https://x.com/FznKhokhar) |
+| Facebook | [@FznKhokhar](https://www.facebook.com/FznKhokhar) |
+| Snapchat | [@FznKhokhar](https://www.snapchat.com/add/FznKhokhar) |
+| About.me | [@FznKhokhar](https://about.me/FznKhokhar) |
+
+---
+
+<div align="center">
+
+**Faizan Khokhar** · **@FznKhokhar** · **Entrepreneur**
+
+</div>
