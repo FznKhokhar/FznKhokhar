@@ -6,7 +6,7 @@
 
 ## About
 
-**Hey, I am Faizan Khokhar. I am an Entrepreneur.**
+**Hey, I am Faizan Khokhar 👋 Entrepreneur working on online businesses.**
 
 |  |  |
 |---|---|
